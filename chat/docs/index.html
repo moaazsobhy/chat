@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة تخليص جمركي ذكية</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="app">
+    <header class="topbar">
+        <div class="topbar-brand">
+            <div class="brand-dot">AI</div>
+            <div class="topbar-title">
+                <strong>منصة تخليص جمركي</strong>
+                <span>مساعد معاملات وشحنات</span>
+            </div>
+        </div>
+        <div class="topbar-actions">
+            <button class="ghost-btn" id="newChatBtn" type="button">معاملة جديدة</button>
+        </div>
+    </header>
+
+    <main class="panel">
+        <section class="hero" id="heroSection">
+            <div class="hero-copy" id="heroCopy">
+                <h1>ما الإجراء الجمركي الذي تريد البدء به؟</h1>
+                <p>اسأل عن المستندات، وصف البضاعة، حالة الشحنة، أو صياغة مراسلات العملاء والتخليص.</p>
+            </div>
+
+            <section class="messages" id="messages">
+                <div class="empty-state" id="emptyState"></div>
+            </section>
+
+            <div class="composer-wrap">
+                <footer class="composer">
+                    <form class="composer-box" id="chatForm">
+                        <button class="composer-plus" type="button" aria-label="إضافة">+</button>
+                        <label class="sr-only" for="messageInput">اكتب تفاصيل الشحنة أو سؤالك هنا</label>
+                        <textarea id="messageInput" name="message" placeholder="اكتب تفاصيل الشحنة أو سؤالك هنا" required></textarea>
+                        <div class="composer-actions">
+                            <div class="status" id="statusText">جاهز</div>
+                            <button class="icon-btn" type="button" aria-label="تنبيه">⌕</button>
+                            <button class="send-btn" id="sendBtn" type="submit" aria-label="إرسال">◉</button>
+                        </div>
+                    </form>
+                </footer>
+
+                <div class="quick-actions">
+                    <button class="quick-chip" type="button" data-prompt="اعمل لي قائمة المستندات المطلوبة لتخليص شحنة استيراد.">
+                        <span class="chip-icon">◌</span>
+                        <span>المستندات المطلوبة</span>
+                    </button>
+                    <button class="quick-chip" type="button" data-prompt="اكتب لي رسالة للعميل توضح سبب تأخر الإفراج الجمركي.">
+                        <span class="chip-icon">⌁</span>
+                        <span>رسالة للعميل</span>
+                    </button>
+                    <button class="quick-chip" type="button" data-prompt="راجع وصف البضاعة واكتشف ما إذا كان يحتاج توضيح قبل التقديم الجمركي.">
+                        <span class="chip-icon">▣</span>
+                        <span>مراجعة وصف البضاعة</span>
+                    </button>
+                </div>
+
+                <div class="meta-row">
+                    <div class="meta-pill" id="countPill">عدد المتابعات: 0</div>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>
